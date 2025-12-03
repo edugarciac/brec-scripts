@@ -5,11 +5,13 @@
 ** Ayesha Temuri **
 ** Felix Ferrando **
 ** Riccardo Zanussi **
+** Arnau Oncins **
 
-# Mid-year/End-year reviews process
+# AUSTRIAN TEAM
+** Martin Steiner **
 
 ## Purpose
-to evaluate the performance of a person in the position
+To evaluate the performance of a person in the position
 
 ## Overview
 - The process happen twice per year: mid-year review and end-year review.
@@ -27,7 +29,7 @@ to evaluate the performance of a person in the position
 	•  Collaborates and exchanges best practices
 
  
-### Customer and Market Excellence
+### Customer and Market Excellencepw
 	•  Strives for excellence at every touch point with the customer  
 	•  Fosters state of the art technical/ operational knowledge and strives for continuous simplification
 	•  Wants to be the benchmark
